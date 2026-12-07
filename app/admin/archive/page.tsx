@@ -91,8 +91,8 @@ export default function AdminArchivePage() {
   const years = [...new Set(files.map((f) => f.year).filter(Boolean))].sort().reverse() as number[];
 
   const sorted = [...files].sort((a, b) => {
-    let av: string | number = sortKey === "createdAt" ? a.createdAt : sortKey === "title" ? a.title : (a.year ?? 0);
-    let bv: string | number = sortKey === "createdAt" ? b.createdAt : sortKey === "title" ? b.title : (b.year ?? 0);
+    const av: string | number = sortKey === "createdAt" ? a.createdAt : sortKey === "title" ? a.title : (a.year ?? 0);
+    const bv: string | number = sortKey === "createdAt" ? b.createdAt : sortKey === "title" ? b.title : (b.year ?? 0);
     if (typeof av === "string") return sortDir === "asc" ? av.localeCompare(bv as string) : (bv as string).localeCompare(av);
     return sortDir === "asc" ? (av as number) - (bv as number) : (bv as number) - (av as number);
   });

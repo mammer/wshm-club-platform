@@ -82,6 +82,21 @@ ADMIN_EMAIL=you@example.org ADMIN_PASSWORD='a long passphrase' npx tsx scripts/s
 Production deployment on a shared host is described in [docs/deploy.md](docs/deploy.md), and the security
 checklist I worked through is in [docs/security-checklist.md](docs/security-checklist.md).
 
+## Checks
+
+Every push to `main` and every pull request runs lint, a type-check and a production build on GitHub
+Actions ([.github/workflows/ci.yml](.github/workflows/ci.yml)). You can run the same checks locally:
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+ESLint uses the Next.js config. Three of the newer React Compiler rules (`set-state-in-effect`,
+`static-components` and `refs`) are set to warnings for now, because the admin pages break them in a lot
+of places. Fixing those properly is on my list.
+
 ## What I learned
 
 - Arabic support is more than translation files. Layout direction, number formatting, fonts and icons that

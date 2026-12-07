@@ -114,13 +114,13 @@ export default function AdminLoginPage() {
           </div>
 
           <blockquote className="text-white/25 text-xs italic max-w-[280px] leading-loose" style={{ fontFamily: "Cairo, sans-serif" }}>
-            "الرياضة شرف وأخلاق قبل أن تكون بطولة وألقاب"
+            &ldquo;الرياضة شرف وأخلاق قبل أن تكون بطولة وألقاب&rdquo;
           </blockquote>
         </div>
 
         <div className="relative border-t border-white/8 py-4 px-12 flex items-center gap-2">
           <Shield size={13} className="text-[#CC0000]" />
-          <span className="text-white/25 text-xs">Espace d'administration sécurisé — Accès réservé</span>
+          <span className="text-white/25 text-xs">Espace d&apos;administration sécurisé — Accès réservé</span>
         </div>
       </div>
 
@@ -137,7 +137,7 @@ export default function AdminLoginPage() {
 
           <div className="mb-7">
             <h2 className="text-[26px] font-extrabold text-[#1a1a1a] leading-tight">Bienvenue 👋</h2>
-            <p className="text-gray-400 text-sm mt-1.5">Connectez-vous à l'espace de gestion du club</p>
+            <p className="text-gray-400 text-sm mt-1.5">Connectez-vous à l&apos;espace de gestion du club</p>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-4">
